@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | ARQ Tech Consulting</title>
+  <meta name="description" content="Contáctenos para una primera consulta sobre ciberseguridad, infraestructura, redes y proyectos de TI. arqtech_servicio@arqtech.cr, teléfonos (506) 8884-0082, (506) 8992-9084 y (506) 8914-0718.">
+  <link rel="icon" href="logo/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="logo/logo-128.png" alt="">
+        <span>ARQ Tech<br>Consulting</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="servicios.html">Servicios</a>
+        <a href="experiencia.html">Experiencia</a>
+        <a href="acerca-de.html">Acerca de</a>
+        <a href="perspectiva.html">Perspectiva</a>
+      </nav>
+      <a class="btn" href="contacto.html" aria-current="page">Solicitar Consultoría</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title">Contáctenos</h1>
+          <p class="hero__subtitle">Cuéntenos su reto tecnológico. Le responderemos para entender su necesidad y proponerle los siguientes pasos.</p>
+        </div>
+        <div class="hero__visual">
+          <img src="hero-contacto.png" alt="Contacto con ARQ Tech Consulting: correo, teléfono y formulario de consulta">
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="contact">
+      <div class="container">
+
+        <!-- Datos de contacto -->
+        <div class="services__grid services__grid--values">
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <h3 class="card__title">Correo electrónico</h3>
+            <p class="card__text"><a href="mailto:arqtech_servicio@arqtech.cr">arqtech_servicio@arqtech.cr</a></p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+            <h3 class="card__title">Teléfonos</h3>
+            <p class="card__text"><a href="tel:+50688840082">(506) 8884-0082</a></p>
+            <p class="card__text"><a href="tel:+50689929084">(506) 8992-9084</a></p>
+            <p class="card__text"><a href="tel:+50689140718">(506) 8914-0718</a></p>
+          </article>
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+            <h3 class="card__title">Sitio web</h3>
+            <p class="card__text"><a href="https://www.arqtech.cr">www.arqtech.cr</a></p>
+          </article>
+        </div>
+
+        <!-- Formulario -->
+        <h2 class="section-title">Envíenos su consulta</h2>
+        <div class="services__grid services__grid--1">
+          <article class="card">
+            <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+            <h3 class="card__title">Formulario de consulta</h3>
+            <p class="card__text">Los campos marcados con * son obligatorios. Su información se trata con discreción.</p>
+
+            <!-- Para enviar sin abrir el correo, ponga en data-endpoint la dirección de su servicio de formularios -->
+            <form class="form" id="form-consulta" data-endpoint="" novalidate>
+              <div class="form__grid">
+                <div class="field">
+                  <label for="nombre">Nombre *</label>
+                  <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="empresa">Empresa u organización</label>
+                  <input type="text" id="empresa" name="empresa" autocomplete="organization">
+                </div>
+                <div class="field">
+                  <label for="correo">Correo electrónico *</label>
+                  <input type="email" id="correo" name="correo" autocomplete="email" required>
+                </div>
+                <div class="field">
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+                </div>
+                <div class="field field--full">
+                  <label for="servicio">Servicio de interés</label>
+                  <select id="servicio" name="servicio">
+                    <option value="">Seleccione una opción</option>
+                    <option>Proyectos de TI</option>
+                    <option>Ciberseguridad</option>
+                    <option>Operaciones de TI</option>
+                    <option>Transformación a la nube</option>
+                    <option>Infraestructura y redes</option>
+                    <option>Contenedores</option>
+                    <option>Estrategia de TI</option>
+                    <option>Cumplimiento regulatorio</option>
+                    <option>Administración de riesgos</option>
+                    <option>Inteligencia artificial</option>
+                    <option>Otro</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="mensaje">Cuéntenos su reto *</label>
+                  <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+                <div class="field field--hidden" aria-hidden="true">
+                  <label for="sitio">No llenar este campo</label>
+                  <input type="text" id="sitio" name="sitio" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="field field--full">
+                  <label class="form__consent" for="acepto">
+                    <input type="checkbox" id="acepto" name="acepto" required>
+                    <span>Acepto que ARQ Tech Consulting use mis datos para responder esta consulta. *</span>
+                  </label>
+                </div>
+              </div>
+              <div class="form__actions">
+                <button class="btn" type="submit">Enviar consulta</button>
+                <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    (function () {
+      var form = document.getElementById('form-consulta');
+      var status = document.getElementById('form-status');
+      var DESTINO = 'arqtech_servicio@arqtech.cr';
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (form.sitio.value) { return; }
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        var d = new FormData(form);
+        var endpoint = form.getAttribute('data-endpoint');
+
+        if (endpoint) {
+          status.textContent = 'Enviando…';
+          fetch(endpoint, { method: 'POST', body: d, headers: { 'Accept': 'application/json' } })
+            .then(function (r) {
+              if (!r.ok) { throw new Error(); }
+              form.reset();
+              status.textContent = 'Gracias. Recibimos su consulta y le responderemos pronto.';
+            })
+            .catch(function () {
+              status.textContent = 'No pudimos enviar el formulario. Escríbanos a ' + DESTINO + ' o llámenos.';
+            });
+          return;
+        }
+
+        var cuerpo = [
+          'Nombre: ' + d.get('nombre'),
+          'Empresa: ' + d.get('empresa'),
+          'Correo: ' + d.get('correo'),
+          'Teléfono: ' + d.get('telefono'),
+          'Servicio de interés: ' + d.get('servicio'),
+          '',
+          d.get('mensaje')
+        ].join('\n');
+        window.location.href = 'mailto:' + DESTINO +
+          '?subject=' + encodeURIComponent('Consulta desde el sitio web - ' + d.get('nombre')) +
+          '&body=' + encodeURIComponent(cuerpo);
+        status.textContent = 'Se abrirá su programa de correo con el mensaje listo. Si no se abre, escríbanos a ' + DESTINO + '.';
+      });
+    })();
+  </script>
+
+</body>
+</html>
